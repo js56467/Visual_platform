@@ -1,0 +1,45 @@
+# ==========================================================
+#  Keil MDK-ARM 编译产物
+# ==========================================================
+MDK-ARM/Visual_Platform_Project/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+MDK-ARM/EventRecorderStub.scvd
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.lst
+MDK-ARM/*.dep
+MDK-ARM/*.bak
+MDK-ARM/*/*.bak
+MDK-ARM/*/*.o
+MDK-ARM/*/*.d
+MDK-ARM/*/*.crf
+MDK-ARM/*/*.axf
+MDK-ARM/*/*.hex
+MDK-ARM/*/*.bin
+MDK-ARM/*/*.map
+MDK-ARM/*/*.htm
+MDK-ARM/*/*.lnp
+MDK-ARM/*/*.sct
+MDK-ARM/*/*.iex
+MDK-ARM/*/*.build_log.htm
+
+# ==========================================================
+#  编辑器 / 操作系统临时文件
+# ==========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ==========================================================
+#  本地备份
+# ==========================================================
+*.bak-*
+_bak/
+bak/
+backup/
